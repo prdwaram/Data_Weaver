@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock vs Crypto Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📈 Stock Market vs 🪙 Crypto Tracker</h1>
+            <p class="subtitle">Real-time correlation between traditional markets and cryptocurrency</p>
+        </header>
+
+        <div class="dashboard">
+            <div class="card">
+                <h2>📊 Stock Market</h2>
+                <div id="stock-data" class="data-grid">
+                    <div class="loading">Loading stock data...</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>💰 Cryptocurrency</h2>
+                <div id="crypto-data" class="data-grid">
+                    <div class="loading">Loading crypto data...</div>
+                </div>
+            </div>
+
+            <div class="card full-width">
+                <h2>🔍 Correlation Insights</h2>
+                <div id="insights" class="insights">
+                    <div class="loading">Analyzing correlations...</div>
+                </div>
+            </div>
+
+            <div class="card full-width chart-card">
+                <h2>📉 Price Trends (24h)</h2>
+                <canvas id="trendChart"></canvas>
+            </div>
+        </div>
+
+        <footer>
+            <p>Data sources: Alpha Vantage (Stocks) & CoinGecko (Crypto) | Updates every 60 seconds</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
